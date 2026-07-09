@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مترو الطائف | برنامج واعد</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="header-container">
+
+<div class="logo">
+<img src="assets/waed-logo.png" alt="واعد">
+</div>
+
+<div class="title">
+
+<h1 id="tripName">🚇 مترو الطائف</h1>
+
+<h2 id="programName">برنامج واعد</h2>
+
+<p id="destination">
+رحلة الإنجاز نحو الطائف 🏔️
+</p>
+
+</div>
+
+<div class="logo">
+<img src="assets/nqsh-logo.png" alt="نقش">
+</div>
+
+</div>
+
+</header>
+
+
+<section class="stats">
+
+<div class="box">
+
+<h3>👥 عدد الطلاب</h3>
+
+<h2 id="studentsCount">0</h2>
+
+</div>
+
+<div class="box">
+
+<h3>🥇 المرشّحين</h3>
+
+<h2 id="qualified">0 / 15</h2>
+
+</div>
+
+<div class="box">
+
+<h3>🛣️ الهدف النهائي للترشّح</h3>
+
+<h2 id="goalKm">400 كم</h2>
+
+</div>
+
+<div class="box">
+
+<h3>📅 اللقاء</h3>
+
+<h2 id="meetingNumber">1</h2>
+
+</div>
+
+<!-- أضف هذا الصندوق -->
+
+<div class="box">
+
+<h3>🚇 مجموع الكيلوات</h3>
+
+<h2 id="totalKm">0 كم</h2>
+
+</div>
+
+<section class="countdown-section">
+
+<div class="countdown-card">
+
+    <span class="count-title">
+        ⏳ اللقاء القادم:
+    </span>
+
+    <span id="nextMeetingDate">
+        1448/1/23
+    </span>
+
+    <span class="separator">|</span>
+
+    <span id="countdown">
+        --:--:--
+    </span>
+
+</div>
+
+</section>
+
+</section><section id="metroSection">
+
+<div id="metroLine">
+
+    <div id="line"></div>
+
+    <div id="stations"></div>
+
+<div id="taifEnd">
+    <div class="mountain"></div>
+</div>
+
+</div>
+</section>
+
+<section class="leadersSection">
+
+<h2>
+🔥 الأقرب للترشّح
+</h2>
+
+<div id="leaders"></div>
+
+</section>
+	
+<div class="search-box">
+
+    <input
+        type="text"
+        id="searchStudent"
+        placeholder="🔍 ابحث عن طالب..."
+        oninput="filterStudents()"
+    >
+
+</div>
+
+<section class="studentsSection">
+
+<h2>
+
+👥 جميع المشاركين
+
+</h2>
+
+<div id="students"></div>
+
+</section>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
